@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis 15 Años - Brithany</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Montserrat', sans-serif; background-color: #fdfafb; color: #4a4a4a; text-align: center; overflow-x: hidden; }
+        h2 { font-family: 'Great Vibes', cursive; font-size: 3.5rem; color: #d4af37; margin-bottom: 20px; }
+        
+        /* PORTADA */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: #fff;
+            padding: 40px 20px;
+        }
+        .hero h1 { font-family: 'Great Vibes', cursive; font-size: 4.5rem; color: #d4af37; line-height: 1.2; }
+        .bienvenida { font-size: 1.1rem; letter-spacing: 3px; text-transform: uppercase; color: #888; margin-bottom: 10px; }
+        
+        .hero-photo-container {
+            width: 100%;
+            max-width: 450px; 
+            margin: 20px auto;
+        }
+        .hero-photo-container img {
+            width: 100%;
+            height: auto; 
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            display: block;
+        }
+        .nombre { font-family: 'Great Vibes', cursive; font-size: 4rem; color: #ffb6c1; margin-top: 15px; }
+
+        /* CUENTA REGRESIVA */
+        .countdown-section { padding: 60px 20px; background-color: #fff; }
+        .countdown { display: flex; justify-content: center; gap: 15px; margin-top: 30px; flex-wrap: wrap; }
+        .time-box { background: #d4af37; color: white; padding: 15px; border-radius: 15px; min-width: 85px; box-shadow: 0 5px 15px rgba(212,175,55,0.2); }
+        .time-box span { font-size: 2rem; font-weight: bold; display: block; }
+        .time-box p { font-size: 0.7rem; text-transform: uppercase; margin: 0; }
+
+        /* DETALLES */
+        .details { padding: 60px 20px; background-color: #fdfafb; }
+        .cards-container { display: flex; flex-wrap: wrap; justify-content: center; gap: 25px; max-width: 1200px; margin: 0 auto; }
+        .card { background: white; padding: 30px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); flex: 1 1 300px; max-width: 380px; border: 1px solid #eee; display: flex; flex-direction: column; justify-content: center; align-items: center;}
+        .card h3 { font-family: 'Great Vibes', cursive; font-size: 2.5rem; color: #d4af37; margin-bottom: 15px; }
+        .card p { margin-bottom: 10px; line-height: 1.6; }
+        .btn { display: inline-block; margin-top: 20px; padding: 12px 25px; background-color: #d4af37; color: white; text-decoration: none; border-radius: 30px; font-weight: 600; transition: 0.3s; }
+
+        /* GALERÍA */
+        .gallery { padding: 60px 20px; background-color: #fff; }
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; max-width: 1000px; margin: 0 auto; }
+        .gallery-item { height: 300px; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; }
+
+        /* RSVP */
+        .rsvp { padding: 80px 20px; background-color: #ffb6c1; color: white; }
+        .btn-whatsapp { background-color: #25D366; padding: 15px 30px; text-decoration: none; color: white; border-radius: 30px; font-weight: bold; display: inline-block; margin-top: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+
+        @media (max-width: 600px) {
+            .hero h1, .nombre { font-size: 3.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <div class="hero-top-text">
+            <p class="bienvenida">Estás invitado a celebrar</p>
+            <h1>Mis 15 Años</h1>
+        </div>
+        <div class="hero-photo-container">
+            <img src="portada.jpg.jpeg" alt="Brithany">
+        </div>
+        <p class="nombre">Brithany</p>
+    </header>
+
+    <section class="countdown-section">
+        <h2>Faltan Solo:</h2>
+        <div class="countdown">
+            <div class="time-box"><span id="days">00</span><p>Días</p></div>
+            <div class="time-box"><span id="hours">00</span><p>Horas</p></div>
+            <div class="time-box"><span id="minutes">00</span><p>Minutos</p></div>
+            <div class="time-box"><span id="seconds">00</span><p>Segundos</p></div>
+        </div>
+    </section>
+
+    <section class="details">
+        <h2>Detalles del Evento</h2>
+        <div class="cards-container">
+            <div class="card">
+    <h3>Recepción</h3>
+    <p>Sábado, 25 de Abril 2026</p>
+    <p>21:00 hrs<br><strong>Local Espacio Perla Rosa</strong></p>
+    <a href="https://maps.app.goo.gl/TT7P6qPz8tWf1m9L7" target="_blank" class="btn">Ver Mapa</a>
+</div>
+            <div class="card">
+                <h3>Código de Vestimenta</h3>
+                <p><strong>Tenida Elegante</strong></p>
+                <p><em>Por favor, reservar el tono rosa exclusivamente para la quinceañera.</em></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <h2>Un Poco de Mí</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="foto1.jpg.jpeg"></div>
+            <div class="gallery-item"><img src="foto2.jpg.jpeg"></div>
+            <div class="gallery-item"><img src="foto3.jpg.jpeg"></div>
+            <div class="gallery-item"><img src="foto4.jpg.jpeg"></div>
+        </div>
+    </section>
+
+    <section class="rsvp">
+        <h2>¿Nos Acompañas?</h2>
+        <p>Tu presencia es mi mejor regalo. Confirma tu asistencia aquí:</p>
+        <a href="https://wa.me/595985921549?text=Hola%20Brithany!%20Confirmo%20mi%20asistencia%20a%20tus%2015%20años." target="_blank" class="btn btn-whatsapp">Confirmar por WhatsApp</a>
+    </section>
+
+    <script>
+        // Fecha actualizada al 25 de abril de 2026
+        const countDownDate = new Date("Apr 25, 2026 21:00:00").getTime();
+        const x = setInterval(function() {
+            const now = new Date().getTime();
+            const distance = countDownDate - now;
+            
+            document.getElementById("days").innerHTML = Math.floor(distance / (1000 * 60 * 60 * 24));
+            document.getElementById("hours").innerHTML = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            document.getElementById("minutes").innerHTML = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            document.getElementById("seconds").innerHTML = Math.floor((distance % (1000 * 60)) / 1000);
+            
+            if (distance < 0) { 
+                clearInterval(x); 
+                document.querySelector(".countdown").innerHTML = "<h3>¡Es hoy!</h3>"; 
+            }
+        }, 1000);
+    </script>
+</body>
+</html>
